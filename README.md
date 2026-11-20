@@ -2,8 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![JavaScript](https://img.shields.io/badge/Language-JavaScript-blue.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)](https://github.com/Hirishi24)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Hirishi24/claude-chat-exporter/pulls)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)](https://github.com/akashsaladi)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/akashsaladi/claude-chat-exporter/pulls)
 
 A powerful, lightweight, zero-dependency JavaScript tool designed to extract and export your complete **Anthropic Claude (`claude.ai`)** conversation histories into cleanly formatted, highly readable **Markdown (`.md`)** files. 
 
@@ -134,7 +134,7 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 *Full Stack Developer, AI Automation Engineer & Open Source Enthusiast*
 
 * 🌐 **Portfolio & Website**: [https://portfolio.hirishi.co.in/](https://portfolio.hirishi.co.in/)
-* 🐙 **GitHub**: [@Hirishi24](https://github.com/Hirishi24)
+* 🐙 **GitHub**: [@akashsaladi](https://github.com/akashsaladi)
 * 💼 **LinkedIn**: [https://www.linkedin.com/in/akashsaladi/](https://www.linkedin.com/in/akashsaladi/)
 * ✉️ **Email**: [harshasivaakashsaladi@gmail.com](mailto:harshasivaakashsaladi@gmail.com)
 
